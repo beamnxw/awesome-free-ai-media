@@ -60,6 +60,7 @@ These have ongoing or recurring free access according to the reviewed official p
 
 | Tool | Make | Starter access | Important catch | Official source |
 | --- | --- | --- | --- | --- |
+| **[LobbyClip](https://www.lobbyclip.com/)** | Two-photo Hotel Lobby-style duo video for friends, couples and pets | **One lifetime 3-second, 480p trial per eligible Google account**, no payment card needed for the trial | Submit during 16:00–10:00 next day, Beijing time (UTC+8), subject to enabled generation and capacity; the trial is reserved even for failed or uncertain tasks. Additional videos, longer durations and 720p are paid. | [Official trial FAQ](https://www.lobbyclip.com/) (checked 2026-12-29; documentation review, no generation test) |
 | **[Runway](https://app.runwayml.com/)** | Creative media including video | **125 credits once**; 5 GB asset storage | Credits do not refill monthly. Model, resolution and export access depend on the current Free account. | [Pricing](https://runway.com/pricing) |
 
 ## Local images & video
